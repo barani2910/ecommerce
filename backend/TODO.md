@@ -1,0 +1,4 @@
+- [x] Fix authRoutes.js: Change 'new user' to 'new User', add await for User.findOne and bcrypt.compare, add return statements for error responses
+- [x] Fix db.js: Add error handling for MongoDB connection
+- [x] Fix authMiddleware.js: Improve catch block in authMiddleware
+- [x] Fix productRoutes.js: Correct require path to '../models/Product'
